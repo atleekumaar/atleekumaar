@@ -71,6 +71,11 @@
 - **Overview:** Developed a production-quality clinical AI radiology workstation to classify axial brain MRI images into four categories (Glioma, Meningioma, Pituitary, No Tumor) using a custom PyTorch Convolutional Neural Network. Integrated real-time Grad-CAM visual explainability, an interactive DICOM/PACS-style viewer, and automated PDF clinical research report generation.
 - **Performance:** Achieved **94.56% test accuracy**, a **0.974 AUC-ROC score**, and **96.2% diagnostic sensitivity** across 1,600 held-out clinical test slices. Delivered real-time forward-pass execution with **~35 ms inference latency** for instant morphological attention visualization.
 
+### [PayPilot — AI-Powered Commerce & Post-Purchase Agent](https://github.com/atleekumaar/paypilot) | [Live Web App](https://paypilot-lac.vercel.app/)
+- **Tech Stack:** Python 3, FastAPI, Next.js 14, TypeScript, Groq LLM, PayPal Orders API v2, Channel3 API, Elasticsearch, AG Grid, Bryntum, Docker, Render
+- **Overview:** Engineered an autonomous conversational commerce and post-purchase operations agent built for the PayPal AI Hackathon. Designed a multi-step tool-augmented pipeline featuring cross-retailer product discovery across **25,000+ merchants**, hybrid lexical/vector retrieval, mathematical ranking (**0–100 composite scoring**), a strict Human-in-the-Loop policy engine enforcing **6 deterministic safety rules** (**$0 autonomy threshold**), PayPal Sandbox checkout integration, and proactive delivery delay detection with interactive AG Grid and Bryntum tracking dashboards.
+- **Performance:** Achieved a **100% pass rate across 207 automated test suites (207/207 passing)**, **100% Postman API verification (18/18 requests, 23/23 `pm.test` assertions passed)**, **0 frontend TypeScript errors**, **< 30 ms merchant inspection fallback latency**, and end-to-end verified PayPal Orders v2 creation and server-side capture settlement (`COMPLETED`).
+
 ### [Kimi K3 Architecture Implementation (kimi-k3-toy)](https://github.com/atleekumaar/atleekumaar)
 - *Tech Stack:* Python, PyTorch, Transformers, LLMs
 - *Overview:* Developed a from-scratch PyTorch implementation of the Kimi K3 LLM architecture, translating complex research paper specifications into functional code without relying on external reference implementations.
