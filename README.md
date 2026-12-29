@@ -11,10 +11,10 @@
 
 AI & Backend Engineer (**Python · FastAPI · PyTorch · PostgreSQL · C++/CUDA**) from Lucknow, India. I build production-grade AI systems, autonomous perception pipelines, and contribute bug fixes to open source.
 
-- 🌱 **Upstream PRs merged** in LucknowAI (`lucknow-live-events`), `foveated-lidar-mapping`, and `CC-Foet_Website`
-- 🔭 **Open PRs under review** in **PyTorch**, **torchvision**, and **EvalAI**
-- 🐞 **2 backend bugs found, reported & fixed** in `LucknowAI/lucknow-live-events` with regression tests
-- 🎓 **B.Tech CSE (Artificial Intelligence)** — University of Lucknow (Expected 2029)
+-  **Upstream PRs merged** in LucknowAI (`lucknow-live-events`), `foveated-lidar-mapping`, and `CC-Foet_Website`
+-  **Open PRs under review** in **PyTorch**, **torchvision**, and **EvalAI**
+-  **2 backend bugs found, reported & fixed** in `LucknowAI/lucknow-live-events` with regression tests
+-  **B.Tech CSE (Artificial Intelligence)** — University of Lucknow (Expected 2029)
 
 <br clear="right" />
 
